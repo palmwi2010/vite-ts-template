@@ -1,0 +1,21 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+*.local
+
+# Generated files
+src/routeTree.gen.ts
+
+# Lock files
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+eslint.config.js
+
+# Misc
+.git
+.vscode
+.idea
